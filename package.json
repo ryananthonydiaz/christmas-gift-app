@@ -1,0 +1,12 @@
+{
+  "name": "christmas-gift-app",
+  "version": "1.0.0",
+  "description": "name drawing app for family christmas gifts",
+  "license": "ISC",
+  "author": "ryan diaz",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

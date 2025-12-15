@@ -1,0 +1,21 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0b0c10;
+  color: #e6e6e6;
+  padding: 24px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-top: 12px;
+}
+
+pre {
+  background: #111;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.mono {
+  font-family: monospace;
+}

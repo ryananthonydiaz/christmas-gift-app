@@ -1,0 +1,67 @@
+{
+  "ryan": {
+    "assignment": ""
+  },
+  "laura": {
+    "assignment": ""
+  },
+  "andrew": {
+    "assignment": ""
+  },
+  "mallory": {
+    "assignment": ""
+  },
+  "rigo": {
+    "assignment": ""
+  },
+  "robert": {
+    "assignment": ""
+  },
+  "christina": {
+    "assignment": ""
+  },
+  "amanda": {
+    "assignment": ""
+  },
+  "jennifer": {
+    "assignment": ""
+  },
+  "names_pool": {
+    "ryan": {
+      "name": "Ryan Diaz",
+      "already_picked": false
+    },
+    "laura": {
+      "name": "Laura Diaz",
+      "already_picked": false
+    },
+    "andrew": {
+      "name": "Andrew Diaz",
+      "already_picked": false 
+    },
+    "mallory": {
+      "name": "Mallory Diaz",
+      "already_picked": false
+    },
+    "rigo": {
+      "name": "Rigo Diaz",
+      "already_picked": false
+    },
+    "robert": {
+      "name": "Robert Velis",
+      "already_picked": false
+    },
+    "christina": {
+      "name": "Christina Velis",
+      "already_picked": false 
+    },
+    "jennifer": {
+      "name": "Jennifer Zamora",
+      "already_picked": false
+    },
+    "amanda": {
+      "name": "Amanda Velis",
+      "already_picked": false
+    }
+  }
+}
